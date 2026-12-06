@@ -1,0 +1,254 @@
+# word|discovery site|visual theme|action|strength
+arc|Geometry stones|form|form|1
+capsule|Geometry stones|form|form|1
+cone|Geometry stones|form|form|1
+cross|Geometry stones|form|form|1
+cube|Geometry stones|form|form|1
+cylinder|Geometry stones|form|form|1
+diamond|Geometry stones|form|form|1
+disk|Geometry stones|form|form|1
+helix|Geometry stones|form|form|1
+hexagon|Geometry stones|form|form|1
+oval|Geometry stones|form|form|1
+prism|Geometry stones|form|form|1
+pyramid|Geometry stones|form|form|1
+rectangle|Geometry stones|form|form|1
+ring|Geometry stones|form|form|1
+sphere|Geometry stones|form|form|1
+sword|Geometry stones|form|form|1
+spiral|Geometry stones|form|form|1
+square|Geometry stones|form|form|1
+star|Geometry stones|form|form|1
+torus|Geometry stones|form|form|1
+triangle|Geometry stones|form|form|1
+wedge|Geometry stones|form|form|1
+ant|Woodland tracks|impact|swarm|3
+bat|Rookery|motion|echo|2
+bear|Woodland tracks|impact|crush|18
+bee|Woodland tracks|impact|swarm|5
+boar|Woodland tracks|impact|push|3
+crab|Woodland tracks|impact|grab|2
+eagle|Rookery|motion|dive|3
+fox|Woodland tracks|impact|dash|5
+frog|Woodland tracks|impact|leap|2
+hawk|Rookery|motion|chase|7
+horse|Woodland tracks|impact|dash|8
+lion|Woodland tracks|impact|warn|4
+moth|Rookery|motion|lure|3
+octopus|Tidal pool|impact|bind|5
+owl|Rookery|motion|sense|5
+rabbit|Woodland tracks|impact|leap|3
+raven|Rookery|motion|mark|5
+scorpion|Woodland tracks|impact|pierce|14
+shark|Tidal pool|impact|pierce|22
+snake|Woodland tracks|impact|bind|3
+spider|Woodland tracks|impact|trap|4
+tiger|Woodland tracks|impact|slash|17
+turtle|Woodland tracks|impact|guard|20
+wolf|Woodland tracks|impact|chase|5
+air|Hot springs|element|push|2
+ash|Hot springs|element|smother|2
+clay|Ore seam|element|slow|2
+copper|Ore seam|element|shock|6
+crystal|Ore seam|element|split|2
+dust|Hot springs|element|hide|3
+earth|Ore seam|element|crush|12
+ember|Hot springs|element|ignite|3
+fire|Hot springs|element|burn|5
+frost|Hot springs|element|chill|3
+glass|Ore seam|element|shatter|10
+gold|Ore seam|element|guard|18
+ice|Hot springs|element|freeze|2
+iron|Ore seam|element|pierce|12
+lava|Hot springs|element|melt|14
+lightning|Hot springs|element|shock|12
+metal|Ore seam|element|deflect|3
+mud|Hot springs|element|slow|4
+obsidian|Ore seam|element|slash|12
+plasma|Hot springs|element|vaporise|18
+quartz|Ore seam|element|echo|3
+salt|Ore seam|element|dry|8
+sand|Ore seam|element|erode|8
+silver|Ore seam|element|cleanse|2
+smoke|Hot springs|element|hide|5
+steam|Hot springs|element|scald|8
+stone|Ore seam|element|stun|1
+sulphur|Ore seam|element|corrode|5
+water|Hot springs|element|soak|4
+bamboo|Grove nursery|nature|stack|3
+birch|Grove nursery|nature|mend|8
+cactus|Grove nursery|nature|repel|3
+moss|Grove nursery|nature|soften|3
+mushroom|Grove nursery|nature|grow|3
+oak|Grove nursery|nature|guard|14
+pine|Grove nursery|nature|pierce|8
+vine|Grove nursery|nature|bind|3
+willow|Grove nursery|nature|bend|3
+cavern|Landform lookout|weather|darken|4
+cliff|Landform lookout|weather|drop|3
+cloud|Weather vane|weather|hover|2
+crater|Landform lookout|weather|crush|14
+dune|Landform lookout|weather|slide|3
+fog|Weather vane|weather|hide|4
+geyser|Landform lookout|weather|rise|4
+glacier|Landform lookout|weather|freeze|3
+hail|Weather vane|weather|swarm|6
+lake|Landform lookout|weather|soak|5
+mist|Weather vane|weather|condense|3
+rain|Weather vane|weather|soak|3
+reef|Landform lookout|weather|trap|5
+river|Landform lookout|weather|drag|4
+snow|Weather vane|weather|chill|4
+spring|Landform lookout|weather|heal|12
+storm|Weather vane|weather|shock|9
+thunder|Weather vane|weather|stun|2
+tide|Landform lookout|weather|pull|4
+wave|Landform lookout|weather|push|5
+wind|Weather vane|weather|drift|4
+anchor|Workshop rack|object|bind|4
+antler|Field specimens|object|lift|3
+arrow|Workshop rack|object|shoot|8
+bell|Workshop rack|object|signal|4
+blade|Workshop rack|object|slash|14
+branch|Field specimens|object|push|3
+cage|Workshop rack|object|trap|5
+chain|Workshop rack|object|drag|3
+chair|Workshop rack|object|build|2
+fang|Field specimens|object|pierce|13
+feather|Field specimens|object|glide|2
+gear|Workshop rack|object|spin|5
+hammer|Workshop rack|object|crush|16
+honey|Field specimens|object|slow|5
+hook|Workshop rack|object|pull|4
+horn|Field specimens|object|warn|5
+lantern|Workshop rack|object|illuminate|6
+mirror|Workshop rack|object|reflect|3
+needle|Workshop rack|object|pierce|11
+net|Workshop rack|object|bind|3
+rope|Workshop rack|object|grab|3
+scale|Field specimens|object|harden|12
+shell|Field specimens|object|guard|16
+shield|Workshop rack|object|block|18
+spear|Workshop rack|object|launch|7
+web|Field specimens|object|trap|4
+wheel|Workshop rack|object|roll|4
+bounce|Movement course|motion|bounce|2
+chase|Movement course|motion|chase|6
+dash|Movement course|motion|dash|9
+dive|Movement course|motion|dive|4
+drift|Movement course|motion|drift|3
+drop|Movement course|motion|drop|4
+fall|Movement course|motion|fall|3
+fly|Movement course|motion|fly|3
+follow|Movement course|motion|follow|4
+glide|Movement course|motion|glide|3
+hover|Movement course|motion|hover|3
+launch|Movement course|motion|launch|9
+leap|Movement course|motion|leap|4
+orbit|Movement course|motion|orbit|4
+return|Movement course|motion|return|5
+rise|Movement course|motion|rise|3
+roll|Movement course|motion|roll|5
+shoot|Movement course|motion|shoot|10
+slide|Movement course|motion|slide|4
+spin|Movement course|motion|spin|6
+swing|Movement course|motion|swing|4
+teleport|Movement course|motion|teleport|5
+throw|Movement course|motion|throw|7
+bind|Sparring manual|impact|bind|5
+block|Sparring manual|impact|block|22
+crack|Sparring manual|impact|crack|9
+crush|Sparring manual|impact|crush|20
+deflect|Sparring manual|impact|deflect|3
+drag|Sparring manual|impact|drag|5
+grab|Sparring manual|impact|grab|4
+lift|Sparring manual|impact|lift|4
+pierce|Sparring manual|impact|pierce|20
+pull|Sparring manual|impact|pull|5
+push|Sparring manual|impact|push|6
+reflect|Sparring manual|impact|reflect|4
+repel|Sparring manual|impact|repel|5
+shatter|Sparring manual|impact|shatter|14
+slash|Sparring manual|impact|slash|20
+slow|Sparring manual|impact|slow|5
+snap|Sparring manual|impact|snap|13
+split|Sparring manual|impact|split|3
+squeeze|Sparring manual|impact|squeeze|7
+strike|Sparring manual|impact|strike|22
+stun|Sparring manual|impact|stun|3
+swarm|Sparring manual|impact|swarm|7
+trap|Sparring manual|impact|trap|6
+boil|Alchemy basin|element|boil|6
+burn|Alchemy basin|element|burn|6
+char|Alchemy basin|element|char|10
+chill|Alchemy basin|element|chill|5
+condense|Alchemy basin|element|condense|4
+corrode|Alchemy basin|element|corrode|6
+dissolve|Alchemy basin|element|dissolve|15
+dry|Alchemy basin|element|dry|10
+erode|Alchemy basin|element|erode|10
+flood|Alchemy basin|element|flood|6
+freeze|Alchemy basin|element|freeze|4
+ignite|Alchemy basin|element|ignite|5
+melt|Alchemy basin|element|melt|16
+quench|Alchemy basin|element|quench|5
+rust|Alchemy basin|element|rust|9
+scorch|Alchemy basin|element|scorch|16
+shock|Alchemy basin|element|shock|14
+smother|Alchemy basin|element|smother|4
+soak|Alchemy basin|element|soak|6
+spark|Alchemy basin|element|spark|7
+vaporise|Alchemy basin|element|vaporise|22
+bend|Crafting patterns|creation|bend|4
+bloom|Crafting patterns|creation|bloom|5
+build|Crafting patterns|creation|build|4
+carve|Crafting patterns|creation|carve|3
+craft|Crafting patterns|creation|craft|2
+duplicate|Crafting patterns|creation|duplicate|2
+expand|Crafting patterns|creation|expand|4
+bigger|Crafting patterns|creation|expand|4
+fold|Crafting patterns|creation|fold|4
+forge|Crafting patterns|creation|forge|3
+grow|Crafting patterns|creation|grow|4
+harden|Crafting patterns|creation|harden|16
+join|Crafting patterns|creation|join|3
+merge|Crafting patterns|creation|merge|5
+mould|Crafting patterns|creation|mould|4
+plant|Crafting patterns|creation|plant|4
+polish|Crafting patterns|creation|polish|4
+shape|Crafting patterns|creation|shape|4
+shrink|Crafting patterns|creation|shrink|4
+soften|Crafting patterns|creation|soften|5
+sprout|Crafting patterns|creation|sprout|3
+stack|Crafting patterns|creation|stack|5
+stitch|Crafting patterns|creation|stitch|3
+weave|Crafting patterns|creation|weave|4
+cleanse|Scout and healer notes|support|cleanse|4
+darken|Scout and healer notes|support|darken|6
+distract|Scout and healer notes|support|distract|4
+echo|Scout and healer notes|support|echo|4
+feed|Scout and healer notes|support|feed|7
+guard|Scout and healer notes|support|guard|25
+heal|Scout and healer notes|support|heal|25
+hide|Scout and healer notes|support|hide|6
+illuminate|Scout and healer notes|support|illuminate|8
+lure|Scout and healer notes|support|lure|5
+mark|Scout and healer notes|support|mark|8
+mend|Scout and healer notes|support|mend|15
+reveal|Scout and healer notes|support|reveal|8
+sense|Scout and healer notes|support|sense|8
+signal|Scout and healer notes|support|signal|8
+silence|Scout and healer notes|support|silence|5
+summon|Scout and healer notes|support|summon|4
+track|Scout and healer notes|support|track|8
+warn|Scout and healer notes|support|warn|7
+grass|Woodland trail|nature|grow|2
+creek|Creek crossing|weather|soak|4
+trail|Woodland trail|weather|track|5
+boulder|Creek crossing|object|crush|14
+bridge|Creek crossing|object|build|3
+cabin|Cabin porch|object|guard|12
+log|Woodland trail|object|roll|4
+stepping-stone|Woodland trail|object|leap|2
+hive|Magic spellbook|object|swarm|5
+spellbook|Magic spellbook|object|reveal|6

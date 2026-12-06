@@ -20,6 +20,7 @@ sphere
 spiral
 square
 star
+sword
 torus
 triangle
 wedge
@@ -46,7 +47,6 @@ scorpion
 shark
 snake
 spider
-stag
 tiger
 turtle
 wolf
@@ -83,31 +83,20 @@ sulphur
 water
 
 Plants and fungi
+grass
 bamboo
-bark
 birch
-blossom
-bramble
 cactus
-fern
-ivy
-leaf
-lichen
-lotus
 moss
 mushroom
-nettle
 oak
 pine
-pollen
-reed
-root
-seed
-thorn
 vine
 willow
 
 Weather and terrain
+creek
+trail
 cavern
 cliff
 cloud
@@ -131,6 +120,13 @@ wave
 wind
 
 Objects and natural forms
+hive
+spellbook
+boulder
+bridge
+cabin
+log
+stepping-stone
 anchor
 antler
 arrow
@@ -236,6 +232,7 @@ vaporise
 
 Creation and change
 bend
+bigger
 bloom
 build
 carve
